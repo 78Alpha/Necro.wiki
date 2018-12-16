@@ -11,3 +11,7 @@ The long hated feature INIT, used to make the OS run after a fresh install, will
 ## APP Isolation
 
 APPs have long integrated into the main OS file, causing it to bloat to several Megabytes! Many of these APPs have common functions, and we took it upon ourselves to add those functions int o the core OS, slimming APPs and making Lux lightning fast!
+
+## Lux Supports RAM
+
+Lux will be supporting RAM in the near future, allowing temporary but fast storage for day to day tasks. Data may be lost if the machine is powered off without saving RAM contents to disk, so don't forget to save!
